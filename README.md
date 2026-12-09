@@ -16,6 +16,6 @@ Run the simulation directly in your browser without any installation:
 ## How to Run Locally (Offline)
 1. Clone this repository or download it as a ZIP file:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/plavici/feedcore-3d-oak-kelompok6
    ```
 2. Open `index.html` (or `original/FeedCore3D.html`) directly in any modern web browser, or serve it via a local web server (e.g., `npx serve .` or `python -m http.server`).
