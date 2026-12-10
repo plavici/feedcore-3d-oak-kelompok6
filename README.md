@@ -4,7 +4,7 @@ This repository contains the modular web application for **FeedCore 3D**, an int
 
 ## Live Demo
 Run the simulation directly in your browser without any installation:  
-**[Launch FeedCore 3D Live Demo](https://plavici.github.io/feedcore-3d-oak-kelompok6/)**
+**[Launch FeedCore 3D Live Demo](https://plavici.github.io/feedcore-3d-oak-kelompok5/)**
 
 ## Directory Structure
 - `index.html` — Main HTML entry point separated from inline CSS, inline JavaScript, and Base64 assets.
